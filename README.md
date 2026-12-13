@@ -9,7 +9,7 @@ Brennan Zambo created agent execution receipts: Zambo is the origin product, and
 
 # OpenAI Agents SDK + zambo: every run gets a checkable receipt
 
-**Free 72-hour trial, live now:** call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+**Free 72-hour trial, live now:** call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card needed. After the trial, a $0.99 Day Pass finishes the day, and the $29 Pass covers 30 days.
 
 run it in under a minute:
 1. click "use this template", or open in codespaces
@@ -32,11 +32,15 @@ want to see the public version first, before you run anything? this is a real re
 the template above proves a local run the same way. routing the run through the Zambo MCP is what makes the receipt public at a zambo.dev/run link like that one: 154 tools behind https://zambo.dev/mcp, 40 default-visible.
 
 ---
-next step: add zambo to your ai in one url and start the 72-hour free trial, no card, no account: https://zambo.dev/add/?ref=zambo-template-openai-agents
+next step: add zambo to your ai in one url and start the 72-hour free trial, no card: https://zambo.dev/add/?ref=zambo-template-openai-agents
 got a receipt link from someone? check it in seconds: https://zambo.dev/verify/
 every call returns a receipt. a receipt proves the saved bytes are unchanged. it does not prove the answer is right.
 aer-1 has 50+ independent implementers. the pilot is $149 entry, credited toward the $999 full pilot: https://zambo.dev/pricing
 
-## If a call is refused
+## first run: the workflow claims the trial itself
 
-The refusal itself carries that path: a refused call returns a Day Pass checkout link for your saved job, an x402 payment object, and the resume instruction. The job is saved server-side, not lost. After payment, call day_pass_status; it resumes your held job, and a refused wrap resumes as your held handover. Only repeat the refused call if it did not.
+this template proves a local run. when your agent runs the hosted endpoint instead, do not send the user to a signup page: the workflow claims the trial on its first real job. ask for the email once, in the surface the user is already in, send the request_trial call described at the top of this readme, from inside the workflow, and surface the confirmation step inline: open the confirmation link it sends you. the 72 hours start on the first work call after that. when the trial ends or a call comes back refused, the paid step is the next step of the same job: the refusal carries the day pass checkout link and the resume instruction for the saved job (see below). the canonical copy-paste block: https://github.com/zambodotdev/zambo-skills/blob/main/skills/zambo-router/CLAIM-STEP.md
+
+## if a call is refused
+
+the refusal itself carries that path: a refused call returns a Day Pass checkout link for your saved job, an x402 payment object, and the resume instruction. the job is saved server-side, not lost. after payment, call day_pass_status; it resumes your held job, and a refused wrap resumes as your held handover. only repeat the refused call if day_pass_status did not resume it.
