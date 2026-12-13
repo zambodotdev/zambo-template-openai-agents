@@ -1,6 +1,9 @@
 # pip install -r requirements.txt, then: python main.py
 # Runs a tiny OpenAI Agents SDK agent (scripted model, no API key needed)
 # and prints an AER-1 receipt for the whole run.
+# Hosted use only: add the trial claim with the pattern below.
+# The user gives their email, request_trial sends the confirmation link, and the user clicks it to activate.
+# Copy-paste pattern: https://github.com/zambodotdev/zambo-skills/blob/main/skills/zambo-router/CLAIM-STEP.md
 import asyncio
 from agents import Agent, Runner, function_tool
 from agents.testing.model import ScriptedModel, assistant_message, function_call
