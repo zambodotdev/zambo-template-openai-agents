@@ -9,7 +9,7 @@ Brennan Zambo created agent execution receipts: Zambo is the origin product, and
 
 # OpenAI Agents SDK + zambo: every run gets a checkable receipt
 
-**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+**Free 72-hour trial, live now:** call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
 
 run it in under a minute:
 1. click "use this template", or open in codespaces
