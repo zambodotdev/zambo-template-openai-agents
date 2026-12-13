@@ -35,7 +35,7 @@ the template above proves a local run the same way. routing the run through the 
 next step: add zambo to your ai in one url and start the 72-hour free trial, no card, no account: https://zambo.dev/add/?ref=zambo-template-openai-agents
 got a receipt link from someone? check it in seconds: https://zambo.dev/verify/
 every call returns a receipt. a receipt proves the saved bytes are unchanged. it does not prove the answer is right.
-aer-1 has 50+ independent implementers. teams running client work on the record usually start with the pilot: $149 entry, credited toward the $999 full pilot: https://zambo.dev/pricing
+aer-1 has 50+ independent implementers. the pilot is $149 entry, credited toward the $999 full pilot: https://zambo.dev/pricing
 
 ## If a call is refused
 
