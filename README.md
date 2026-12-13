@@ -19,10 +19,23 @@ run it in under a minute:
 what you get: your OpenAI Agents SDK run is recorded as an AER-1 receipt: every model call, tool call, and agent step hash-chained under one merkle root, so anyone can later confirm the record was not changed after the run, without trusting any server. swap the scripted model for your real model and the receipt covers the real run the same way.
 full guide: https://zambo.dev/answers/add-aer1-receipts-to-openai-agents-sdk-agents/
 
+what a run prints (the template's own output, in order):
+
+```
+final answer: <the scripted run's answer>
+receipt id: <the id printed for your run>
+verified by the built-in AER-1 verifier: no problems
+independent check: aer1-verify receipt.json
+```
+
+want to see the public version first, before you run anything? this is a real receipt from a live Zambo call (a Bitcoin price snapshot, 2026-11-16), checkable by anyone with no account: https://zambo.dev/run/f1dd10f7-7c53-4532-9cf2-ec0147e3f516
+the template above proves a local run the same way. routing the run through the Zambo MCP is what makes the receipt public at a zambo.dev/run link like that one: 154 tools behind https://zambo.dev/mcp, 40 default-visible.
+
 ---
 next step: add zambo to your ai in one url and start the 72-hour free trial, no card, no account: https://zambo.dev/add/?ref=zambo-template-openai-agents
 got a receipt link from someone? check it in seconds: https://zambo.dev/verify/
 every call returns a receipt. a receipt proves the saved bytes are unchanged. it does not prove the answer is right.
+aer-1 has 50+ independent implementers. teams running client work on the record usually start with the pilot: $149 entry, credited toward the $999 full pilot: https://zambo.dev/pricing
 
 ## If a call is refused
 
